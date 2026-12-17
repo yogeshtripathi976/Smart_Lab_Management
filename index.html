@@ -1,1 +1,153 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SmartLab Management</title><link rel="stylesheet" href="assets/css/style.css"><script defer src="assets/js/app.js"></script></head><body><div class="login-page"><section class="login-visual"><div class="brand"><div class="brandmark">⌘</div><div>SmartLab <small>MANAGEMENT SYSTEM</small></div></div><div><span class="badge" style="background:#ffffff20;color:white">CAMPUS LAB OPERATIONS</span><h1>Smarter labs.<br>Better learning.</h1><p>One connected workspace to manage laboratory schedules, bookings, equipment and maintenance across your campus.</p></div><div style="font-size:11px;color:#cbd5ff">© 2026 SmartLab Management System</div></section><section class="login-content"><div class="login-box"><div style="display:flex;justify-content:flex-end"><button class="icon-btn" id="themeToggle" onclick="toggleTheme()">☾</button></div><div class="brand" style="padding:15px 0 0"><div class="brandmark">⌘</div><div>SmartLab <small>WELCOME BACK</small></div></div><h2>Sign in to your portal</h2><p>Choose your role to continue to the right workspace.</p><form id="loginForm"><div class="field"><label>EMAIL ADDRESS</label><input type="email" placeholder="you@college.edu" required></div><div class="field"><label>PASSWORD</label><input type="password" placeholder="Enter your password" required></div><div class="field"><label>SELECT PORTAL</label></div><div class="role-pick"><button type="button" class="selected" data-role="admin">♙<br>Admin</button><button type="button" data-role="student">▣<br>Student</button><button type="button" data-role="technician">⚙<br>Technician</button></div><button class="btn">Sign in →</button></form><div class="footer-note">Interactive frontend preview · Demo login only · Spring Boot / MySQL connection is the next stage</div></div></section></div></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>SmartLab Management</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script defer src="assets/js/app.js"></script>
+</head>
+
+<body>
+
+    <div class="login-page">
+
+        <section class="login-visual">
+
+            <div class="brand">
+                <div class="brandmark">⌘</div>
+
+                <div>
+                    SmartLab
+                    <small>MANAGEMENT SYSTEM</small>
+                </div>
+            </div>
+
+            <div>
+                <span class="badge" style="background:#ffffff20;color:white">
+                    CAMPUS LAB OPERATIONS
+                </span>
+
+                <h1>
+                    Smarter labs.<br>
+                    Better learning.
+                </h1>
+
+                <p>
+                    One connected workspace to manage laboratory
+                    schedules, bookings, equipment and maintenance
+                    across your campus.
+                </p>
+            </div>
+
+            <div style="font-size:11px;color:#cbd5ff">
+                © 2026 SmartLab Management System
+            </div>
+
+        </section>
+
+        <section class="login-content">
+
+            <div class="login-box">
+
+                <div style="display:flex;justify-content:flex-end">
+                    <button
+                        class="icon-btn"
+                        id="themeToggle"
+                        onclick="toggleTheme()">
+                        ☾
+                    </button>
+                </div>
+
+                <div class="brand" style="padding:15px 0 0">
+
+                    <div class="brandmark">⌘</div>
+
+                    <div>
+                        SmartLab
+                        <small>WELCOME BACK</small>
+                    </div>
+
+                </div>
+
+                <h2>Sign in to your portal</h2>
+
+                <p>
+                    Choose your role to continue to the right workspace.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="field">
+                        <label>EMAIL ADDRESS</label>
+
+                        <input
+                            type="email"
+                            placeholder="you@college.edu"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label>PASSWORD</label>
+
+                        <input
+                            type="password"
+                            placeholder="Enter your password"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label>SELECT PORTAL</label>
+                    </div>
+
+                    <div class="role-pick">
+
+                        <button
+                            type="button"
+                            class="selected"
+                            data-role="admin">
+                            ♙<br>
+                            Admin
+                        </button>
+
+                        <button
+                            type="button"
+                            data-role="student">
+                            ▣<br>
+                            Student
+                        </button>
+
+                        <button
+                            type="button"
+                            data-role="technician">
+                            ⚙<br>
+                            Technician
+                        </button>
+
+                    </div>
+
+                    <button class="btn">
+                        Sign in →
+                    </button>
+
+                </form>
+
+                <div class="footer-note">
+                    Interactive frontend preview · Demo login only ·
+                    Spring Boot / MySQL connection is the next stage
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
